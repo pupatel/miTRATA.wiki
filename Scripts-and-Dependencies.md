@@ -1,28 +1,41 @@
 This wiki provides details about using buildClassifier.py script.
 
 ### **Required Dependencies**
-`Python 2.x` and following python modules:  
-* `pandas  `  
-* `Numpy  ` 
-* `Scipy `
+`Python 3.x` and following python modules:  
+* `subprocess  `  
+* `multiprocessing  ` 
+* `logging`
 * `Matplotlib `   
-* `scikit-learn` - This python package provides variety of machine learning algorithms. Downlaod - http://scikit-learn.org/stable/install.html#   
- 
-
+* `datetime`
+* `time`
+* `timeit`
+* `argparse`
+* `PyPDF2`
+* `random`
 
 ### **Script Parameters**
-`n_trees`- The number of trees in the forest (Default - 100)  
-`n_features`- The number of features to consider when looking for the best split (Default - 5)  
-`n_classes`-  Binary class classification (Default - 2, Do not change)  
-`n_folds`- Number of k-fold cross-validation (Default - 5)  
-`n_jobs` - The number of jobs to run in parallel (Default - 10)  
-`Best_k_features` - Number of features to select using Information gain (Default - 250)  
-`InputFile`- Feature file generated from Generate_Features.py (e.g. 'Features.csv')  
+1. `PATH  to the INPUT FOLDER`- Folder containing sequence file(s) in Tag_count format with “tag” preceding “count”; no blank lines separating sequences are permitted. Tag should be separated from count by only 1 TAB.    
+
+1. `PATH to the GENOME INDEX`- Bowtie index for the plant/animal of interest 
+1. `miRNA file`-  Sequences must be in FASTA format with the ">name" proceeding each sequence; no blank lines separating sequences are permitted. Only A, U, C, G, T are allowed. Keep the name of the sequences short to retain optimal quality of the figures. For example, instead of ">osa-miR523f MIMAT0023516 Oryza sativa" as a name for a sequence in the FASTA file, use ">osa-miR818f" 
+1. `PATH to the OUTPUT FOLDER`- Output folder for results
+ 
 
 ### **Running the script**
-`python buildClassifier.py`
+`python3.4  ["PATH  to the INPUT FOLDER"] ["PATH to the GENOME INDEX"] [miRNA file] ["PATH to the OUTPUT FOLDER"] `
+
+* Example Usage `python3.4  Tailing_Pipeline_v13.py  "/Tailing /Input " "/GenomeIndex/MAIZE_AGPv2_genome"  miRNA.fa  "/Tailing /Output"`
 
 ### **Output File**
 * **Results Folder**
-   1.  Performance_Report.txt - Performance measures such as accuracy, sensitivity, specificity, precision, confusion matrix, and information gain based ranked `Best_k_features`  
-   1.  ROC_Detailed.png
+   1.  merged_full.pdf — a single pdf with all images  
+   1.  individual pdfs
+   1.  text files stores tailing and truncation information (i.e. tail patterns and their lengths)
+
+***
+
+### **NOTE**
+
+* Ideally, I would create a Tailing folder and put the script and miRNA file in there. Then, I would copy all tag count files inside the Tailing folder.    
+* Next, I would create an input folder inside the Tailing folder (Tailing/Input) and copy the tag count files there too. 
+* Next, I would create an output folder under Tailing folder (Tailing/Output). Output folder is where you'll have all your results.    
