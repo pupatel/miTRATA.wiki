@@ -1,4 +1,4 @@
-This webtool (described in a 2015 paper in Bioinformatics) can be used to find differential 3′ truncation (decay) and tailing (addition of 3' nucleotides) modifications of plant small RNAs. Below workflow along thoroughly described in the manuscript.
+This program (described in a 2015 paper in Bioinformatics) can be used to find differential 3′ truncation (decay) and tailing (addition of 3' nucleotides) modifications of small RNAs in animals and plants. Below workflow along thoroughly described in the manuscript.
 
 ![Worflow](https://github.com/pupatel/miTRATA/blob/master/img/miTRATA.png)
 
