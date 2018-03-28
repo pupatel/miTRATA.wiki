@@ -36,6 +36,6 @@ This wiki provides details about using buildClassifier.py script.
 
 ### **NOTE**
 
-* Ideally, I would create a Tailing folder and put the script and miRNA file in there. Then, I would copy all tag count files inside the Tailing folder.    
-* Next, I would create an input folder inside the Tailing folder (Tailing/Input) and copy the tag count files there too. 
-* Next, I would create an output folder under Tailing folder (Tailing/Output). Output folder is where you'll have all your results.    
+* Ideally, create a Tailing folder and put the script and miRNA file in there. Then, copy all tag count files inside the Tailing folder.    
+* Next, create an input folder inside the Tailing folder (Tailing/Input) and copy the tag count files there too. 
+* Next, create an output folder under Tailing folder (Tailing/Output). Output folder is where you will have all your results.    
