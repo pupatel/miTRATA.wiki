@@ -1,5 +1,13 @@
-This webtool (described in a 2015 paper in Bioinformatics) can be used to find differential 3′ truncation (decay) and tailing (addition of 3' nucleotides) modifications of plant small RNAs; it requires the following inputs:
+This webtool (described in a 2015 paper in Bioinformatics) can be used to find differential 3′ truncation (decay) and tailing (addition of 3' nucleotides) modifications of plant small RNAs. Below workflow along thoroughly described in the manuscript.
 
-1. Small RNA sequence files. 
-1. Genome of interest (aka the bowtie index, which can be selected by drop down – provided in the webtool).
-1. List of mature miRNA sequence(s) (FASTA format) from miRBase. A link is provided in our webtool to collect mature miRNA sequence(s) from miRBase.
+![Worflow](https://github.com/pupatel/miTRATA/blob/master/img/miTRATA.png)
+
+**Note:** This Git repository provides necessary scripts to run this program as a standalone version. 
+
+***
+
+### It requires the following inputs:
+
+**1.** Small RNA sequence files.    
+**2.** Genome of interest (aka the bowtie index, which can be selected by drop down – provided in the webtool).      
+**3.** List of mature miRNA sequence(s) (FASTA format) from miRBase. 
