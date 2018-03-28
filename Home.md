@@ -11,3 +11,10 @@ This program (described in a 2015 paper in Bioinformatics) can be used to find d
 **1.** Small RNA sequence files.    
 **2.** Genome of interest (aka the bowtie index, which can be selected by drop down – provided in the webtool).      
 **3.** List of mature miRNA sequence(s) (FASTA format) from miRBase. 
+
+
+---
+
+Author:   
+Parth Patel  
+pupatel@udel.edu | parth1415@gmail.com
